@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-![Dashboard](https://github.com/user-attachments/assets/336f559a-402e-43e5-84c5-dd5d0b10e240)
+![Dashboard Screenshot](https://github.com/user-attachments/assets/43041df5-2c82-42bc-857b-9c99e90b8d9f)
 
 This project focuses on analyzing student data using Tableau to explore the relationship between different academic and lifestyle factors and student counts.
 
